@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(mv tmp-scaffold/* tmp-scaffold/.gitignore .)",
+      "Bash(rm -rf tmp-scaffold)",
+      "Bash(npm install:*)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npx tsc:*)",
+      "Bash(npx vite:*)",
+      "mcp__e56161b1-93c9-47bf-abf4-2aac031dcccb__deploy_to_vercel",
+      "Bash(npx vercel:*)",
+      "Bash(find C:UsersianmhOneDriveDocumentsJeliza Work Plannersrccomponentsweekly -type f -name *.ts -o -name *.tsx -o -name *.js -o -name *.jsx)",
+      "Bash(npm run:*)"
+    ]
+  }
+}

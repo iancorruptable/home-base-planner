@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#B0A2B8"/>
+  <!-- Minimalist house shape -->
+  <path d="M16 7 L6 15.5 L8.5 15.5 L8.5 24.5 L23.5 24.5 L23.5 15.5 L26 15.5 Z" fill="white" opacity="0.95"/>
+  <!-- Left window -->
+  <rect x="11" y="14" width="3.5" height="3.5" rx="0.7" fill="#D8D0DE"/>
+  <!-- Right window -->
+  <rect x="17.5" y="14" width="3.5" height="3.5" rx="0.7" fill="#D8D0DE"/>
+  <!-- Door -->
+  <rect x="13.5" y="19" width="5" height="5.5" rx="0.7" fill="#D8D0DE"/>
+  <circle cx="17" cy="22" r="0.6" fill="#B0A2B8"/>
+</svg>
